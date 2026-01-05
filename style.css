@@ -1,0 +1,152 @@
+  body {
+      background-color: #f7f9fb;
+      /* 浅灰色背景，让白色卡片更突出 */
+      font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      display: flex;
+      justify-content: center;
+      margin: 0;
+      padding: 40px 20px;
+  }
+
+  button {
+      padding: 12px 25px;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      background-color: #e9bf01;
+      color: white;
+      transition: all 0.2s;
+      cursor: pointer;
+  }
+
+  button:hover {
+      background-color: #d4ae00;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(233, 191, 1, 0.3);
+  }
+
+  .app-wrapper {
+      max-width: 1050px;
+      width: 100%;
+  }
+
+  .main-card {
+      background: white;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 40px;
+  }
+
+  .action {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+      gap: 15px;
+  }
+
+  #catshow {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-bottom: 15px;
+  }
+
+  #catshow .catimage {
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      height: 500px;
+      width: 950px;
+  }
+
+  .favorite-section {
+      background: white;
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+      
+  }
+
+  .favorite-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      /* 标题和清空按钮各占两端 */
+      margin-bottom: 20px;
+      border-bottom: 2px solid #f0f0f0;
+      padding-bottom: 10px;
+  }
+
+  #titel {
+      margin: 0;
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+      width: 100%;
+      justify-content: space-between;
+  }
+
+  #removeallbtn {
+      font-size: 13px;
+      padding: 6px 12px;
+      background-color: #ff4d4f;
+      /* 清空用红色提示危险 */
+  }
+
+  #favorite {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      min-height: 100px;
+  }
+
+  #favorite #noitem {
+      color: #999;
+      font-style: italic;
+  }
+
+  .favoriteitem {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      background: #fff;
+      padding: 10px;
+      border: 1px solid #f0f0f0;
+      border-radius: 12px;
+      transition: transform 0.2s;
+  }
+
+  .favoriteitem:hover {
+      transform: scale(1.03);
+  }
+
+  .favoriteitem button {
+      background-color: #f0f0f0;
+      color: #666;
+      font-size: 12px;
+      padding: 5px 15px;
+  }
+
+  .favoriteitem button:hover {
+      background-color: #ff4d4f;
+      color: white;
+  }
+
+  .favoriteitem img {
+      margin: 5px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      height: 150px;
+      width: 150px;
+  }
+
+  .favoriteitem time {
+      margin-top: 5px;
+      margin-bottom: 5px;
+      text-align: center;
+  }

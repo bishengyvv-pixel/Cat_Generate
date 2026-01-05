@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<style></style>
+
+<body>
+  <div class="app-wrapper">
+    <div class="main-card">
+      <div id="catshow">
+        <img id="catimage1" class="catimage">
+      </div>
+      <div class="action">
+        <button id="newcat" onclick='Getcat()'>下一只</button>
+        <button id="Favorite1" onclick="Favorite('catimage1')">收藏</button>
+      </div>
+    </div>
+    <div class="favorite-section">
+      <div class="favorite-header">
+        <h2 id="titel">你的收藏：</h2>
+      </div>
+      <div id="favorite">
+      </div>
+    </div>
+  </div>
+</body>
+
+<script src="script.js"></script>
+
+</html>
